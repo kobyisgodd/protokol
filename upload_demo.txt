@@ -1,0 +1,2 @@
+Toto je demo subor pre upload na server.
+Sluzi na overenie nacitania zo suboru v klientovi.
